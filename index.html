@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qiniverse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="desktop" class="view active">
+<div class="overlay">
+<h1>Qiniverse</h1>
+<p>Click anywhere to know me.</p>
+<button id="openPortfolio">ENTER</button>
+<button id="dice">🎲</button>
+</div>
+</section>
+
+<section id="portfolio" class="view">
+<div class="top"><button class="back">←</button><h2>Portfolio</h2></div>
+<div class="grid"></div>
+</section>
+
+<section id="capsule" class="view">
+<button class="back">←</button>
+<div class="machine">
+<div class="balls"></div>
+<button id="draw">开始扭蛋</button>
+</div>
+</section>
+
+<div id="eggModal" class="modal">
+<button id="close">×</button>
+<img id="eggImg">
+</div>
+
+<script src="script.js"></script>
+</body></html>

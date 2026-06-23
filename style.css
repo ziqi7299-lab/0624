@@ -1,0 +1,16 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#f7f3ef}
+.view{display:none;min-height:100vh}.active{display:block}
+#desktop{background:url('assets/desktop/desktop-bg.jpeg') center/cover;height:100vh}
+.overlay{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:white;background:rgba(0,0,0,.2)}
+h1{font-size:72px;margin:0}.overlay p{font-size:24px}
+button{border:none;border-radius:20px;padding:12px 24px;cursor:pointer}
+#dice{position:fixed;right:30px;top:30px;font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;padding:40px}
+.grid img,.modal img{width:100%;border-radius:20px}
+.machine{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh}
+.balls{width:320px;height:320px;border-radius:50%;background:rgba(200,180,255,.4)}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);padding:40px}
+.modal.show{display:flex;align-items:center;justify-content:center}
+.modal img{max-height:90vh;width:auto}
+.top,.back{margin:20px}
